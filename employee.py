@@ -1,11 +1,10 @@
 class Employee:
-    
+    Increment = 2  # Class-level increment, shared by all employees
+
     def __init__(self, fname, lname, salary):
         self.fname = fname
         self.lname = lname
         self.salary = salary
-        self.Increment = 2  # Instance-level Increment, can be overridden for each object
-        #self.email = fname + lname + '@email.com'
 
     def increase(self):
         self.salary = int(self.salary * self.Increment)
